@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://etf21-debug.github.io/sitemap.xml
 Sitemap: https://etf21-debug.github.io/-/sitemap.xml
